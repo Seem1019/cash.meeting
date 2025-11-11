@@ -1,0 +1,42 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "cash.meeting.api", "cash.meeting.api\cash.meeting.api.csproj", "{8B65DFFC-68A6-4CCA-920D-A59D8D7FEEB3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "cash.meeting.application", "cash.meeting.application\cash.meeting.application.csproj", "{31488EFE-637C-4769-B017-F97363418616}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		readme.MD = readme.MD
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "cash.meeting.application.tests", "cash.meeting.application.tests\cash.meeting.application.tests.csproj", "{398A9994-FBEF-4C9F-B372-8C088BFA78A2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8B65DFFC-68A6-4CCA-920D-A59D8D7FEEB3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8B65DFFC-68A6-4CCA-920D-A59D8D7FEEB3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8B65DFFC-68A6-4CCA-920D-A59D8D7FEEB3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8B65DFFC-68A6-4CCA-920D-A59D8D7FEEB3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{31488EFE-637C-4769-B017-F97363418616}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{31488EFE-637C-4769-B017-F97363418616}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{31488EFE-637C-4769-B017-F97363418616}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{31488EFE-637C-4769-B017-F97363418616}.Release|Any CPU.Build.0 = Release|Any CPU
+		{398A9994-FBEF-4C9F-B372-8C088BFA78A2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{398A9994-FBEF-4C9F-B372-8C088BFA78A2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{398A9994-FBEF-4C9F-B372-8C088BFA78A2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{398A9994-FBEF-4C9F-B372-8C088BFA78A2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {900BDDA1-DAFC-473A-9A86-5E4AC2A5D8DC}
+	EndGlobalSection
+EndGlobal
