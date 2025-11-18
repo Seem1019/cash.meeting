@@ -18,5 +18,5 @@ public class SearchTransactionsHandler()
 
 
 public record SearchTransactionsRequest(int PageSize, int PageNumber, string DeviceCode, int DeviceId, List<TransactionType> TransactionTypes) : PagedRequest(PageSize, PageNumber)
-{
+{  
 }

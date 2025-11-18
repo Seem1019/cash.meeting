@@ -16,12 +16,15 @@ if (app.Environment.IsDevelopment())
 
 app.UseHttpsRedirection();
 
-app.MapPost("/search", async ([FromServices] SearchTransactionsHandler handler, [FromBody] SearchTransactionsRequest request) =>
+app.MapGet("/search", async (
+    [FromServices] SearchTransactionsHandler handler,
+    [AsParameters] SearchTransactionsQuery query) =>
 {
+    var request = query.ToRequest();
     var response = await handler.Handle(request);
     return TypedResults.Ok(response);
 })
 .Produces<PagedResult<TransactionDto>>()
-.WithDescription("Search transactions (paginated result)");
+.WithDescription("Search transactions (paginated, idempotent). Filter by transaction types.");
 
 app.Run();
